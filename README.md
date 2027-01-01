@@ -1,5 +1,5 @@
 # Car-Pooling-System
-- A car pooling system designed to promote safe, affordable and eco-friendly transportation.
+- A car pooling system designed to promote safe,affordable and eco-friendly transportation.
 
 * Car_Pooling.sql – Contains database creation, table structures, sample records and SQL queries.
 
